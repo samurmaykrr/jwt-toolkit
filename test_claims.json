@@ -1,0 +1,7 @@
+{
+  "sub": "user456",
+  "name": "John Doe",
+  "email": "john@example.com",
+  "role": "admin",
+  "permissions": ["read", "write", "delete"]
+}

@@ -20,7 +20,7 @@ A powerful Python CLI tool for decoding, generating, validating, and debugging J
 pip install jwt-toolkit
 
 # Install from source
-git clone https://github.com/yourusername/jwt-toolkit.git
+git clone https://github.com/samurmaykrr/jwt-toolkit.git
 cd jwt-toolkit
 pip install -e .
 ```
@@ -213,7 +213,7 @@ Standard Claims
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/jwt-toolkit.git
+git clone https://github.com/samurmaykrr/jwt-toolkit.git
 cd jwt-toolkit
 
 # Install with development dependencies
@@ -322,4 +322,4 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 ## Support
 
-If you encounter any issues or have questions, please [open an issue](https://github.com/yourusername/jwt-toolkit/issues) on GitHub.
+If you encounter any issues or have questions, please [open an issue](https://github.com/samurmaykrr/jwt-toolkit/issues) on GitHub.
